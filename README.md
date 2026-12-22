@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="assets/harshitha-pixel-world-banner.png" alt="Harshitha's cozy magical pixel world: a moonlit purple study nook beside a castle" width="100%" />
-
+<img src="./harshitha-pixel-world-banner.png"
+     alt="Harshitha's pixel art world"
+     width="100%">
 ### ✦ Developer · Learner · Explorer ✦
 
 [![GitHub](https://img.shields.io/badge/GitHub-harshitha4547-201A35?style=for-the-badge&logo=github&logoColor=E8C8FF)](https://github.com/harshitha4547)
