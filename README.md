@@ -1,67 +1,36 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=16&pause=1800&color=E8C56A&center=true&vCenter=true&width=650&height=55&lines=HARSHITHA%27S+PIXEL+WORLD;PLAYER+ONE+HAS+ENTERED;WELCOME%2C+PLAYER!" alt="Harshitha's Pixel World" />
+<img src="assets/harshitha-pixel-world-banner.png" alt="Harshitha's cozy magical pixel world: a moonlit purple study nook beside a castle" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0b1020&height=12&section=header" width="100%" alt="" />
+### ✦ Developer · Learner · Explorer ✦
 
-**PLAYER 01**　`B.TECH • COMPUTER SCIENCE`　**WORLD: THE INTERNET**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-1b1b2f?style=flat-square&logo=github&logoColor=E8C56A)](https://github.com/harshitha4547)
-[![Email](https://img.shields.io/badge/EMAIL-1b1b2f?style=flat-square&logo=gmail&logoColor=E8C56A)](mailto:harshithamudem@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-harshitha4547-201A35?style=for-the-badge&logo=github&logoColor=E8C8FF)](https://github.com/harshitha4547)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-201A35?style=for-the-badge&logo=gmail&logoColor=F4B7D8)](mailto:harshithamudem@gmail.com)
 
 </div>
 
 ---
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║                     ✦ PLAYER PROFILE ✦                      ║
-╠══════════════════════════════════════════════════════════════╣
-║  NAME       Harshitha                                        ║
-║  CLASS      Computer Science Student                         ║
-║  ROLE       Aspiring Software Developer                      ║
-║  INTEREST   Artificial Intelligence / Machine Learning       ║
-║  STATUS     LEARNING • BUILDING • EXPLORING                  ║
-╚══════════════════════════════════════════════════════════════╝
-```
+## 🌙 A little about me
 
-Hi! I'm Harshitha, a third-year B.Tech Computer Science student. I enjoy solving programming problems, exploring new technologies, and building practical projects. I'm especially interested in software development, Artificial Intelligence, Machine Learning, and Generative AI.
+Hi, I'm **Harshitha**, a third-year B.Tech Computer Science student interested in software development, Artificial Intelligence, Machine Learning, and Generative AI.
 
-## 🗺️ WORLD MAP — WHAT I'M INTO
+I enjoy solving programming problems, learning new technologies, and building practical projects. I'm currently growing my Python and AI/ML skills while strengthening my computer science foundations.
 
-| Zone | Interests |
-|:--|:--|
-| `01` **Dev Valley** | Software Development |
-| `02` **AI Kingdom** | Artificial Intelligence |
-| `03` **ML Mountains** | Machine Learning |
-| `04` **GenAI Galaxy** | Generative AI |
-| `05` **Puzzle Dungeon** | Problem Solving and Data Structures |
-
-## 🎒 INVENTORY — TECHNICAL SKILLS
-
-**Current tool in hand**
+## 🎒 My inventory
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="42" />
-  <br />
-  <sub>Python · currently learning</sub>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub, and VS Code" />
 </p>
 
-**Knowledge collected**
+| Area | Skills and topics |
+|---|---|
+| **Programming** | Python *(learning)* |
+| **Core computer science** | Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks |
+| **AI & ML** | Artificial Intelligence, Machine Learning |
+| **Tools** | Git, GitHub, VS Code |
 
-`Data Structures`　`Algorithms`　`DBMS`　`Operating Systems`　`Computer Networks`
-
-**AI / ML areas**
-
-`Artificial Intelligence`　`Machine Learning`
-
-**Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, and VS Code" />
-</p>
-
-## 📜 QUEST LOG — CURRENTLY LEARNING
+## 📚 Current quests
 
 - [ ] Python for AI/ML development
 - [ ] Machine Learning and Deep Learning
@@ -71,37 +40,28 @@ Hi! I'm Harshitha, a third-year B.Tech Computer Science student. I enjoy solving
 - [ ] Practical Software Development
 - [ ] Advanced Algorithms
 
-## 🏫 SAVE POINT — EDUCATION
+## 🏫 Save point: education
 
-```text
-╭────────────────────────────────────────────╮
-│                CURRENT SAVE                │
-├────────────────────────────────────────────┤
-│  DEGREE       B.Tech                       │
-│  BRANCH       Computer Science             │
-│  YEAR         3rd Year                     │
-│  SEMESTER     6th Semester                 │
-╰────────────────────────────────────────────╯
-```
+**B.Tech in Computer Science and Engineering**
 
-## 📊 PLAYER STATS — GITHUB ACTIVITY
+Currently in **3rd Year (6th Semester)**.
 
-<div align="center">
+## ✨ Worlds I want to explore
 
-<img src="https://github-readme-stats.vercel.app/api?username=harshitha4547&show_icons=true&hide_border=true&bg_color=0b1020&title_color=e8c56a&icon_color=9bd7c5&text_color=d8d9e6" alt="Harshitha's GitHub statistics" width="95%" />
+- Software Development
+- Artificial Intelligence
+- Machine Learning
+- Generative AI
+- Problem Solving and Data Structures
 
-<img src="https://streak-stats.demolab.com?user=harshitha4547&hide_border=true&background=0b1020&ring=e8c56a&fire=ef8f78&currStreakLabel=e8c56a&sideLabels=d8d9e6&dates=9297ad" alt="Harshitha's GitHub streak" width="95%" />
-
-</div>
-
-## 🛖 MULTIPLAYER — FIND ME
+## 📡 Find me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-1b1b2f?style=for-the-badge&logo=github&logoColor=e8c56a)](https://github.com/harshitha4547)
-[![Email](https://img.shields.io/badge/Email-1b1b2f?style=for-the-badge&logo=gmail&logoColor=ef8fba)](mailto:harshithamudem@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20my%20profile-201A35?style=for-the-badge&logo=github&logoColor=E8C8FF)](https://github.com/harshitha4547)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-201A35?style=for-the-badge&logo=gmail&logoColor=F4B7D8)](mailto:harshithamudem@gmail.com)
 
-**LinkedIn:** Add your LinkedIn profile URL here.
+**LinkedIn:** Add your LinkedIn profile URL.
 
 </div>
 
@@ -109,12 +69,6 @@ Hi! I'm Harshitha, a third-year B.Tech Computer Science student. I enjoy solving
 
 <div align="center">
 
-```text
-  ✦ QUEST ACCEPTED: KEEP LEARNING ✦
-  Thanks for visiting my world.
-  See you in the next level!
-```
-
-<sub>Made with curiosity, coffee, and a little 8-bit magic.</sub>
+*Thanks for stopping by my little corner of the internet. Keep exploring. Keep creating.* 🌙
 
 </div>
